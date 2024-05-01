@@ -10,5 +10,16 @@ The Navigator is a Python program, which scans the sFSS and generates a web page
 
 In addition to the Python code (Navigate.py), executables for Windows, macOS (for both Intel- and silicon-based chips) and shell scripts for Linux/Unix using Python v3 are provided to ensure the Navigator can be used if the Python interpreter is not installed. The executables are distributed with [ENCORE releases](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/releases), and are available from the [Navigator repository releases](https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator/releases).  The Python script and compilation instructions are found on the [GitHub repository](https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator) of the sFSS Navigator. 
 
+***
+
+**VERSIONS**
+
+* Version 1.0 (9 May 2023) - Compatible with ENCORE Template Version 3.x
+* Version 1.5 (23 May 2023) - Compatible with ENCORE Template Version 3.x and 4.x
+
+Note: updates of the sFSS navigator can be obtained from the https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator/releases
+
+***
+
 
 * See also: https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator
