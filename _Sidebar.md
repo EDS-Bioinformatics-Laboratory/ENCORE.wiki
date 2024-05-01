@@ -12,4 +12,4 @@ Version History
 [template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Template
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Pre-defined files
 [Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Navigator
-[manual]
+[manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
