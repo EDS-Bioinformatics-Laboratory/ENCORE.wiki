@@ -7,6 +7,7 @@
 * [Manual][manual]
 * [Cite][cite]
 * [Credits][credits]
+* [License][license]
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
 [history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Version-History
@@ -16,3 +17,4 @@
 [manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
 [cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Cite
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
+[license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
