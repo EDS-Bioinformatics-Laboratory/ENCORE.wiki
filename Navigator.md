@@ -1,1 +1,14 @@
-to be added
+# sFSS Navigator
+
+At later stages of a project, the sFSS may contain a large amount of information potentially making it difficult for the compendium recipient to determine the best point of entry. Therefore, we developed the sFSS Navigator to provide a first overview of the project. It also provides a convenient tool to, for example, browse and show results while the project is still active. 
+
+The project team defines the information in the 0_GETTINGSTARTED file for the compendium recipient to provide pointers to directories and files that contain the most relevant information such as the main results and the data and code that were used to generate these. The sFSS Navigator itself was developed following the ENCORE approach, and the project compendium can be found in Zenodo ([Van Kampen et al., 2023](https://doi.org/10.5281/zenodo.7985655)). 
+
+The Navigator is a Python program, which scans the sFSS and generates a web page (Navigate.html) that can be opened in any web browser. The generated web page consists of four panels (Figure). The content of the panels is configured by the project owner to guide peers to the important parts of the project. A configuration file (Navigation.conf) allows to specify which subdirectories and files to show expandable directory tree (Figure).  
+
+![Navigator panels](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/blob/main/Manuscript/ENCORE_v22_MetaArXiv/Figures/Navigator-Panels.png)
+
+In addition to the Python code (Navigate.py), executables for Windows, macOS (for both Intel- and silicon-based chips) and shell scripts for Linux/Unix using Python v3 are provided to ensure the Navigator can be used if the Python interpreter is not installed. The executables can be found on the [GitHub repository](https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator) of the sFSS Navigator, and are also distributed with [ENCORE releases](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/releases).
+
+
+* See also: https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator
