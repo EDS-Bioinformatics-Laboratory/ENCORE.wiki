@@ -7,11 +7,11 @@ Includes binaries of the sFSS Navigator (Windows, Mac) in the Version 4.0 Releas
 Directory name 'NameOfComputation' changed to 'NameOfComputation_1'
 
 Licenses added to ENCORE 
-*For ENCORE template (in the root directory): ENCORE © 2024 by Antoine van Kampen is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/
-*FILES: 3_LICENSE.{txt,md}
+* For ENCORE template (in the root directory): ENCORE © 2024 by Antoine van Kampen is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/
+   * FILES: 3_LICENSE.md
 
-*For Code (in the \Processing directory): GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
-* FILE: LICENSE
+* For Code (in the \Processing directory): GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+   * FILE: LICENSE
 
 ## Version 4.01 (25 April 2024)
 
