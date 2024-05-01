@@ -1,5 +1,19 @@
 # ENCORE
-**Version 4.01 (25 April 2024)**
+
+## Version 4.0 (19 February 2024)
+
+Version associated with ENCORE publication.
+Includes binaries of the sFSS Navigator (Windows, Mac) in the Version 4.0 Release.
+Directory name 'NameOfComputation' changed to 'NameOfComputation_1'
+
+Licenses added to ENCORE 
+*For ENCORE template (in the root directory): ENCORE © 2024 by Antoine van Kampen is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/
+*FILES: 3_LICENSE.{txt,md}
+
+*For Code (in the \Processing directory): GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+* FILE: LICENSE
+
+## Version 4.01 (25 April 2024)
 
 This version is associated with the revised manuscript (in prep).
 * Updated 00_README-FIRST.md to make a distinction between information for the Project Team and the 'Compendium Recipient'.
@@ -9,4 +23,6 @@ This version is associated with the revised manuscript (in prep).
 * Updated 3_LICENSE.md
 * Update of 0_README.md in \Code. Now refers to 0_README.md in 0_SoftwareEnvironment
 * Update of 0_README.md in 0_SoftwareEnvironment. Now contains more detailed information and links to conda, renv, etc
-* 'Discussions' and 'Wiki' has been activated to provide channels to communicate with the scientific community about ENCORE
+
+'Discussions' and 'Wiki' has been activated to provide channels to communicate with the scientific community about ENCORE
+Version History has been moved from 'Issues' to the Wiki
