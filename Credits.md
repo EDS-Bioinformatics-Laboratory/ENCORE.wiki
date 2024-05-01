@@ -1,6 +1,6 @@
 # Credits
 
-ENCORE is an initiative of the Bioinformatics Laboratory ([[www.bioinformaticslaboratory.eu](http://www.bioinformaticslaboratory.eu/)]) with contributions from all many group members:
+ENCORE is an initiative of the [Bioinformatics Laboratory](www.bioinformaticslaboratory.eu)  with contributions from many group members:
 
 - Prof. dr. Antoine van Kampen
 - Dr. Perry Moerland
