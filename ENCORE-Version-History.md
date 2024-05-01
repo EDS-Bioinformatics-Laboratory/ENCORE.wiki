@@ -1,4 +1,3 @@
-# ENCORE
 
 ## Version 4.0 (19 February 2024)
 
