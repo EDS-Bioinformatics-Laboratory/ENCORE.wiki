@@ -9,7 +9,7 @@
 * [Version history][history]
 * [Credits][credits]
 * [License][license]
-* [Cite][cite]
+* [How to cite][cite]
 * [Contact][contact]
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
