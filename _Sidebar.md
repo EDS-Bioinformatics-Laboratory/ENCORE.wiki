@@ -2,7 +2,7 @@
 
 * [Home][home]
 * [Background][background]
-* [Template][template]
+* [Template (sFFS)][template]
 * [Predefined files][predefinedfiles]
 * [Navigator][navigator]
 * [Manual][manual]
