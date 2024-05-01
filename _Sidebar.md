@@ -1,4 +1,4 @@
-# My menu
+# ENCORE
 * [Home][home]
 * [Version history][history]
 * [ENCORE Template][template]
