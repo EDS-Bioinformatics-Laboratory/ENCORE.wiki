@@ -1,4 +1,3 @@
-# License
 
 License for the ENCORE template including the pre-defined files.
 
