@@ -1,7 +1,8 @@
 ![Logo](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/blob/main/Manuscript/ENCORE_v22_MetaArXiv/Figures/ENCORE-logo.png)
 
 * [Home][home]
-* [ENCORE Template][template]
+* [Background][background]
+* [Template][template]
 * [Predefined files][predefinedfiles]
 * [Navigator][navigator]
 * [Manual][manual]
@@ -12,12 +13,13 @@
 * [Contact][contact]
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
-[history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Version-History
+[background]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Background
 [template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Template
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Predefined-files
 [Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Navigator
 [manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
-[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Cite
+[history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Version-History
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
 [license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
+[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Cite
 [Contact]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/contact
