@@ -14,7 +14,7 @@
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
 [background]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Background
-[template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Template
+[template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Standardized-File-System-Structure-(sFFS)
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Predefined-files
 [Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Navigator
 [manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
