@@ -5,6 +5,8 @@
 * [Predefined files][predefinedfiles]
 * [Navigator][navigator]
 * [Manual][manual]
+* [Cite][cite]
+* [Credits][credits]
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
 [history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Version-History
@@ -12,3 +14,5 @@
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Predefined-files
 [Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Navigator
 [manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
+[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Cite
+[credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
