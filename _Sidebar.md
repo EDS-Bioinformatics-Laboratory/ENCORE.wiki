@@ -1,13 +1,14 @@
+![Logo](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/blob/main/Manuscript/ENCORE_v22_MetaArXiv/Figures/ENCORE-logo.png)
 # ENCORE
 * [Home][home]
-* [Version history][history]
 * [ENCORE Template][template]
 * [Predefined files][predefinedfiles]
 * [Navigator][navigator]
 * [Manual][manual]
-* [Cite][cite]
+* [Version history][history]
 * [Credits][credits]
 * [License][license]
+* [Cite][cite]
 * [Contact][contact]
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
