@@ -1,9 +1,12 @@
 Version History
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Version history][Version History]
+* [ENCORE Template][template]
+* [Predefined files][predefinedfiles]
+* [Navigator][navigator]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/ENCORE/wiki/Home
+[template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Template
+[predefinedfiles]: https://github.com/myproject/wiki/User-manual
+[Navigator]: https://github.com/myproject/wiki/Navigator
