@@ -1,1 +1,1 @@
-Information about the ENCORE template
+To be added
