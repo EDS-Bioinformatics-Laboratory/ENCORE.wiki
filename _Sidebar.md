@@ -1,5 +1,5 @@
 ![Logo](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/blob/main/Manuscript/ENCORE_v22_MetaArXiv/Figures/ENCORE-logo.png)
-# ENCORE
+
 * [Home][home]
 * [ENCORE Template][template]
 * [Predefined files][predefinedfiles]
