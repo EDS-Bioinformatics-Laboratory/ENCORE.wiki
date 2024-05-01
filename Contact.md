@@ -1,4 +1,3 @@
-# Contact
 
 Antoine van Kampen  
 [Bioinformatics Laboratory](https://bioinformaticslaboratory.eu/)  
