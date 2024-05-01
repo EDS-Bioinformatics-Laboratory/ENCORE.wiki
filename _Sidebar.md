@@ -21,5 +21,5 @@
 [history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Version-History
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
 [license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
-[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Cite
+[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/How-to-cite
 [Contact]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/contact
