@@ -16,9 +16,9 @@
 [background]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Background
 [template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Standardized-File-System-Structure-(sFFS)
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Predefined-files
-[Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Navigator
+[Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/sFSS-Navigator
 [manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
-[history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Version-History
+[history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Version-History
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
 [license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
 [cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Cite
