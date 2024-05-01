@@ -1,1 +1,2 @@
-To be added
+# Standardized File System Structure
+
