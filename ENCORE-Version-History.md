@@ -22,7 +22,9 @@ This version is associated with the revised manuscript (in prep).
 * Updated 3_LICENSE.md
 * Update of 0_README.md in \Code. Now refers to 0_README.md in 0_SoftwareEnvironment
 * Update of 0_README.md in 0_SoftwareEnvironment. Now contains more detailed information and links to conda, renv, etc
-* Updated gitignore-FSS-template.txt in \Processing to exclude all Data directories
+* Updated gitignore-FSS-template.txt in \Processing to exclude all Data directories.
+* Update of Step-by-Step-ENCORE guide
+* Created a separate GitHub repository ([ENCORE AUTOMATION](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION)), which currently contains scripts to automatically setup an ENCORE project but which will be expanded in the future. The Step-by-Step guide and the README.md files in the sFSS root refer to this repository.
 
 'Discussions' and 'Wiki' has been activated to provide channels to communicate with the scientific community about ENCORE
 Version History has been moved from 'Issues' to the Wiki
