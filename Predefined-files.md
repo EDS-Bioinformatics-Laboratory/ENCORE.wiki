@@ -17,7 +17,7 @@ The '**Compendium Recipient**' is, for example, a direct college, a peer, or a r
 
 
 
-##Description of the sFSS sub-directories**
+## Description of the sFSS sub-directories
 
 **\Manuscript**
 
@@ -122,7 +122,7 @@ This sub-directory contains oral or poster presentations (and abstracts) given b
 *Restrictions.* Sharing an sFSS with an (external) colleague may be restricted due to, for example, copyright on PDF files of papers, sensitive/private information (in LabJournal.docx), non-open-access of data, etc. Make sure to remove such information from \Sharing.
 
 
-##Description of the sFSS pre-defined files**
+## Description of the sFSS pre-defined files
 
 **Sharing the project with a Compendium Recipient**
 
