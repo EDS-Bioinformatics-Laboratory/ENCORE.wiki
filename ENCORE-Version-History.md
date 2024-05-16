@@ -12,7 +12,7 @@ Licenses added to ENCORE
 * For Code (in the \Processing directory): GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
    * FILE: LICENSE
 
-## Version 4.1 (25 April 2024)
+## Version 4.1 (16 May 2024)
 
 This version is associated with the revised manuscript (in prep).
 * Updated 00_README-FIRST.md to make a distinction between information for the Project Team and the 'Compendium Recipient'.
