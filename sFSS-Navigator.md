@@ -1,5 +1,5 @@
 
-At later stages of a project, the sFSS may contain a large amount of information potentially making it difficult for the compendium recipient to determine the best point of entry. Therefore, we developed the sFSS Navigator to provide a first overview of the project. It also provides a convenient tool to, for example, browse and show results while the project is still active. 
+At later stages of a project, the sFSS may contain a large amount of information, potentially making it difficult for the compendium recipient to determine the best point of entry. Therefore, we developed the sFSS Navigator to provide a first overview of the project. It also provides a convenient tool to, for example, browse and show results while the project is still active. 
 
 The project team defines the information in the 0_GETTINGSTARTED file for the compendium recipient to provide pointers to directories and files that contain the most relevant information such as the main results and the data and code that were used to generate these. The sFSS Navigator itself was developed following the ENCORE approach, and the project compendium can be found in Zenodo ([Van Kampen et al., 2023](https://doi.org/10.5281/zenodo.7985655)). 
 
