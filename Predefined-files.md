@@ -136,7 +136,7 @@ Throughout the sFSS there are README files that explain the content of the sub-d
 
 To facilitate first-time users, the README file in the root directory also serves as the landing page of the ENCORE template GitHub repository.
 
-Each \*\_README file starts with a ‘0\_’  or ‘00\_’ prefix to ensure it appears at the top of the file list. The only exception is the README.md file in the /Processing directory, which is the default GitHub README file that should not contain a prefix. Because the sFSS (and not GitHub) is the entry point for a project, the GitHub README.md file does not necessarily have to contain a project description. However, you may want to copy the information from 0\_PROJECT.md (see below) into this README.md file. More importantly, it should provide an explanation of the code in the Processing directory and instructions about its execution. 
+Each \*\_README file starts with a ‘0\_’ prefix to ensure it appears at the top of the file list. The only exception is the README.md file in the /Processing directory, which is the default GitHub README file that should not contain a prefix. Because the sFSS (and not GitHub) is the entry point for a project, the GitHub README.md file does not necessarily have to contain a project description. However, you may want to copy the information from 0\_PROJECT.md (see below) into this README.md file. More importantly, it should provide an explanation of the code in the Processing directory and instructions about its execution. 
 
 **0\_PROJECT.md**
 
