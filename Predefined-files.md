@@ -126,7 +126,7 @@ This sub-directory contains oral or poster presentations (and abstracts) given b
 
 **Sharing the project with a Compendium Recipient**
 
-- Several files in the sFSS are provided in different formats (e.g., text, markdown, LaTex, Microsoft Word, HTML). Project Team will remove the formats that will not be used. This prevents that these redundant files cause confusion when the project compendium is archived or shared with a Compendium Recipient. 
+- Several files in the sFSS are provided in different formats (e.g., text, markdown, LaTex, Microsoft Word, HTML). The Project Team has to remove the formats that will not be used. This prevents that these redundant files cause confusion when the project compendium is archived or shared with a Compendium Recipient. 
 - The Step-by-Step-ENCORE-Guide can be removed since this document is only relevant for a Project Team setting up and using ENCORE.
 - Test\_Navigate\_Module.py can be removed.
 
