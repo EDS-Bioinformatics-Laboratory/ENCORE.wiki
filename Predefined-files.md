@@ -126,15 +126,15 @@ This sub-directory contains oral or poster presentations (and abstracts) given b
 
 **Sharing the project with a Compendium Recipient**
 
-- Several files in the sFSS are provided in different formats (e.g., text, markdown, LaTex, Microsoft Word, HTML). The Project Team has to remove the formats that will not be used. This prevents that these redundant files cause confusion when the project compendium is archived or shared with a Compendium Recipient. 
+- Several files in the sFSS are provided in different formats (e.g., text, Markdown, LaTex, Microsoft Word, HTML). The Project Team has to remove the formats that will not be used. This prevents that these redundant files cause confusion when the project compendium is archived or shared with a Compendium Recipient. 
 - The Step-by-Step-ENCORE-Guide can be removed since this document is only relevant for a Project Team setting up and using ENCORE.
 - Test\_Navigate\_Module.py can be removed.
 
-**00\_README-FIRST.{md, txt}, 0\_README.md / README.md**
+**0\_README.md / README.md**
 
 Throughout the sFSS there are README files that explain the content of the sub-directories and provide instructions and a template to guide documentation of the project. Most of these files are so-called Markdown files that can be opened in any text editor, but require a Markdown viewer (e.g., Notepad++, Typora) to show the resulting document. 
 
-To facilitate first-time users, the 00\_README-FIRST file in the root directory also serves as the landing page of the ENCORE template GitHub repository. is also provided as a text file that contains instructions w.r.t. the Markdown files. 
+To facilitate first-time users, the README file in the root directory also serves as the landing page of the ENCORE template GitHub repository.
 
 Each \*\_README file starts with a ‘0\_’  or ‘00\_’ prefix to ensure it appears at the top of the file list. The only exception is the README.md file in the /Processing directory, which is the default GitHub README file that should not contain a prefix. Because the sFSS (and not GitHub) is the entry point for a project, the GitHub README.md file does not necessarily have to contain a project description. However, you may want to copy the information from 0\_PROJECT.md (see below) into this README.md file. More importantly, it should provide an explanation of the code in the Processing directory and instructions about its execution. 
 
@@ -162,7 +162,7 @@ The main use of the GETTINGSTARTED files is to guide a first-time user of a fini
 
 **General**
 
-- **2\_CITATION.md{md,txt}.** 	 How to cite ENCORE and the sFSS Navigator.
+- **2\_CITATION.md.** 	 How to cite ENCORE and the sFSS Navigator.
 - **3\_LICENSE.md.** LICENSE for the ENCORE template.
 - **.FSSignore.** Currently not used but to be used with an application that selects all files needed for sharing.
 
