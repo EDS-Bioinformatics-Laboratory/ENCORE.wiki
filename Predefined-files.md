@@ -55,7 +55,7 @@ One challenge that is only partially addressed by ENCORE concerns the preservati
 
 However, some basic information about the computing environment (e.g., export of Conda environments) can be stored in this directory. 
 
-The sub-directories provide basic information about different environments (e.g., R/Rstudio, Python/PyCharm, Anaconda) for peers not familiar with the used computing environment. In addition, one may find other files such as cheat sheets, tutorials, and exports of (Anaconda) environments.
+The sub-directories provide basic information about different environments (e.g., R/RStudio, Python/PyCharm, Anaconda) for peers not familiar with the used computing environment. In addition, one may find other files such as cheat sheets, tutorials, and exports of (Anaconda) environments.
 
 **\Processing\Data**
 
