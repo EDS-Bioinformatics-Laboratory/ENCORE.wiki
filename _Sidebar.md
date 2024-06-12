@@ -5,6 +5,7 @@
 * [Template (sFFS)][template]
 * [Predefined files][predefinedfiles]
 * [Navigator][navigator]
+* [Complementary Tools][tools]
 * [Manual][manual]
 * [Version history][history]
 * [Credits][credits]
@@ -17,6 +18,7 @@
 [template]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Standardized-File-System-Structure-(sFFS)
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Predefined-files
 [Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/sFSS-Navigator
+[tools]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ComplementaryTools
 [manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
 [history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Version-History
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
