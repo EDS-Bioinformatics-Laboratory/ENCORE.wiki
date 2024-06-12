@@ -12,7 +12,7 @@ ENCORE is an initiative of the Bioinformatics Laboratory ([www.bioinformaticslab
 ***
 
 
-The **FSS Navigator** is part of ENCORE and can be referred to as:
+The **sFSS Navigator** is part of ENCORE and can be referred to as:
 
 * Van Kampen AHC, Mahamune U, Jongejan, A (2023) The standardized file system structure (FSS) navigator. Zenodo. DOI: https://doi.org/10.5281/zenodo.7985655
 
