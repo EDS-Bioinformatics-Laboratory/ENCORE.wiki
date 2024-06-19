@@ -28,3 +28,8 @@ This version is associated with the revised manuscript (in prep).
 
 'Discussions' and 'Wiki' have been activated to provide channels to communicate with the scientific community about ENCORE
 Version History has been moved from 'Issues' to the Wiki
+
+## Version 4.1.1 (19 June 2024)
+* Various changes, extentions, and changes to the README files
+* Update of the Step-By-Step User Guide (Version 13.2)
+* Update of 2_CITATION.md
