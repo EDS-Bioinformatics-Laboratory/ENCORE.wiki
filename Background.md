@@ -2,7 +2,7 @@
 **ENCORE evolution and evaluation**. ENCORE evolved through different versions incorporating changes based on practical experiences, evaluations, and group discussions. This led to gradual improvements in the ENCORE approach and documentation, broader use for research projects, and Git/GitHub proficiency within our research group. In turn, this led to better and more transparent organization of projects and increased reproducibility. Further changes are expected in the future. 
 
 <p align="center">
-<a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-FIGURES/blob/main/NatureCommunications-2024/ENCORE-evolution.png"><img src="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-FIGURES/blob/main/NatureCommunications-2024/ENCORE-evolution.png" width="550"></a>
+<a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT/blob/main/FIGURES/NatureCommunications-2024/ENCORE-evolution.png"><img src="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT/blob/main/FIGURES/NatureCommunications-2024/ENCORE-evolution.png" width="550"></a>
 </p>
 
 # Research life cycle
