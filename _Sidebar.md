@@ -1,4 +1,4 @@
-![Logo](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-FIGURES/blob/main/NatureCommunications-2024/ENCORE-logo.png)
+![Logo](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT/blob/main/NatureCommunications-2024/ENCORE-logo.png)
 * [Home][home]
 * [Background][background]
 * [Template (sFFS)][template]
