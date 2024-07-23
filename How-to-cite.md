@@ -27,4 +27,10 @@ GitHub repository containing the ENCORE sFSS template:
 
 * https://github.com/EDS-Bioinformatics-Laboratory/ENCORE
 
+Scripts to automate specific ENCORE tasks are found here:
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION
+
+ENCORE supplementary material: 
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT
+
 ***
