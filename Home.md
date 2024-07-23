@@ -5,3 +5,19 @@ Outcomes of computational approaches are occasionally often  difficult to reprod
 ENCORE is agnostic to the type of computational project, data, programming language, and ICT infrastructure and does not depend on any software tool. ENCORE improved reproducibility and transparency of computational projects in our group. 
 
 Perhaps the most significant challenge to overcome for routine usage of initiatives such as ENCORE is the lack of incentives to sufficiently motivate researchers to spend sufficient time and effort on reproducibility. We expect ENCORE to contribute to the further development of approaches increasing transparency and reproducibility of computational research. 
+
+***
+
+**GitHub**
+
+GitHub repository containing the ENCORE sFSS template:
+
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE
+
+Scripts to automate specific ENCORE tasks are found here:
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION
+
+ENCORE supplementary material: 
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT
+
+***
