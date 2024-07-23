@@ -30,6 +30,12 @@ This version is associated with the Nature Communication paper (accepted for pub
 Version History has been moved from 'Issues' to the Wiki
 
 ## Version 4.1.1 (19 June 2024)
+**Note: This version is the first version that has a separate branch in the repository. Future versions will also get their own branch.**
 * Various changes, extentions, and changes to the README files
 * Update of the Step-By-Step User Guide (Version 13.2)
 * Update of 2_CITATION.md
+
+## Version 4.x (23 July 2024; Latest version)
+* Updated README file with version number
+* Removed the MetaArXiv manuscript from the /Manuscript folder. Current and future manuscripts will be available from this WIKI.
+
