@@ -8,11 +8,13 @@ Perhaps the most significant challenge to overcome for routine usage of initiati
 
 ***
 
-**GitHub**
-
 GitHub repository containing the ENCORE sFSS template:
 
 * https://github.com/EDS-Bioinformatics-Laboratory/ENCORE
+
+sFSS Navigator: 
+
+* https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator
 
 Scripts to automate specific ENCORE tasks are found here:
 * https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION
