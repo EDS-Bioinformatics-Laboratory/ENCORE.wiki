@@ -1,19 +1,18 @@
+## Version 4.x (23 July 2024; CURRENT VERSION)
+* Updated README file with version number
+* Removed the MetaArXiv manuscript from the /Manuscript folder. Current and future manuscripts will be available from this WIKI.
 
-## Version 4.0 (19 February 2024)
 
-Version associated with ENCORE publication.
-Includes binaries of the sFSS Navigator (Windows, Mac) in the Version 4.0 Release.
-Directory name 'NameOfComputation' changed to 'NameOfComputation_1'
-
-Licenses added to ENCORE 
-* For ENCORE template (in the root directory): ENCORE © 2024 by Antoine van Kampen is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/
-   * FILES: 3_LICENSE.md
-
-* For Code (in the \Processing directory): GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
-   * FILE: LICENSE
+***
+OLDER VERSIONS
+***
+## Version 4.1.1 (19 June 2024)
+**Note: This version is the first version that has a separate branch in the repository. Future versions will also get their own branch.**
+* Various changes, extentions, and changes to the README files
+* Update of the Step-By-Step User Guide (Version 13.2)
+* Update of 2_CITATION.md
 
 ## Version 4.1 (16 May 2024)
-
 This version is associated with the Nature Communication paper (accepted for publication).
 * Updated 00_README-FIRST.md to make a distinction between information for the Project Team and the Compendium Recipient.
 * Removed 00_README-FIRST.txt
@@ -29,13 +28,16 @@ This version is associated with the Nature Communication paper (accepted for pub
 'Discussions' and 'Wiki' have been activated to provide channels to communicate with the scientific community about ENCORE
 Version History has been moved from 'Issues' to the Wiki
 
-## Version 4.1.1 (19 June 2024)
-**Note: This version is the first version that has a separate branch in the repository. Future versions will also get their own branch.**
-* Various changes, extentions, and changes to the README files
-* Update of the Step-By-Step User Guide (Version 13.2)
-* Update of 2_CITATION.md
+## Version 4.0 (19 February 2024)
 
-## Version 4.x (23 July 2024; Latest version)
-* Updated README file with version number
-* Removed the MetaArXiv manuscript from the /Manuscript folder. Current and future manuscripts will be available from this WIKI.
+Version associated with ENCORE publication.
+Includes binaries of the sFSS Navigator (Windows, Mac) in the Version 4.0 Release.
+Directory name 'NameOfComputation' changed to 'NameOfComputation_1'
+
+Licenses added to ENCORE 
+* For ENCORE template (in the root directory): ENCORE © 2024 by Antoine van Kampen is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/
+   * FILES: 3_LICENSE.md
+
+* For Code (in the \Processing directory): GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+   * FILE: LICENSE
 
