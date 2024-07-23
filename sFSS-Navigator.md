@@ -5,7 +5,7 @@ The project team uses the 0_GETTINGSTARTED file to provide the compendium recipi
 
 The Navigator is a Python program, which scans the sFSS and generates a web page (Navigate.html) that can be opened in any web browser. The generated web page consists of four panels (Figure). The content of the panels is configured by the project owner to guide peers to the important parts of the project. A configuration file (Navigation.conf) allows to specify which subdirectories and files to show expandable directory tree (Figure).  
 
-![Navigator panels](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/blob/main/Manuscript/ENCORE_v22_MetaArXiv/Figures/Navigator-Panels.png)
+![Navigator panels](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-FIGURES/blob/main/NatureCommunications-2024/Navigator-Panels.png)
 
 In addition to the Python code (Navigate.py), executables for Windows, macOS (for both Intel- and silicon-based chips) and shell scripts for Linux/Unix using Python v3 are provided to ensure the Navigator can be used if the Python interpreter is not installed. The executables are distributed with [ENCORE releases](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/releases), and are available from the [Navigator repository releases](https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator/releases).  The Python script and compilation instructions are found on the [GitHub repository](https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator) of the sFSS Navigator. 
 
