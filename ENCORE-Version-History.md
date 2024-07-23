@@ -14,7 +14,7 @@ Licenses added to ENCORE
 
 ## Version 4.1 (16 May 2024)
 
-This version is associated with the revised manuscript (in prep).
+This version is associated with the Nature Communication paper (accepted for publication).
 * Updated 00_README-FIRST.md to make a distinction between information for the Project Team and the Compendium Recipient.
 * Removed 00_README-FIRST.txt
 * Rename 00-README-FIRST.md to README.md such that it occurs on the landing page of this repository.
