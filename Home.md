@@ -10,11 +10,11 @@ Reproducibility of computational research is often challenging despite establish
 
 ENCORE WIKI
 
-* [](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki)
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki
 
 ENCORE Discussions
 
-* [](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/discussions)
+* https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/discussions
 
 ENCORE template:
 
