@@ -40,7 +40,7 @@ The ENCORE file system structure (sFSS) is the central hub and entry point for a
 
 We believe it is important to keep in mind that GitHub is designed to support collaborative software development, with versioning of code and text-based documents as core functionalities. GitHub is not designed to support (large-scale) data analysis projects although additional GitHub functionalities (described below) make it a more general computation platform.  Let us first review part of the GitHub functionalities in the context of ENCORE.
 
-![ENCORE setup](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-FIGURES/blob/main/NatureCommunications-2024/ENCORE-environment.png)
+![ENCORE setup](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT/blob/main/FIGURES/NatureCommunications-2024/ENCORE-environment.png)
  
 **Figure 1**. The sFSS and its environment. The green box denotes the Project Compendium (sFSS) with part of the directory structure shown. The sFSS is the central point of entry for a project and is initially cloned from the ENCORE template GitHub repository when starting a new project. The project team is responsible for the organization and documentation of the project. Only the code and code documentation within the project compendium are synchronized to a project specific GitHub repository. An sFSS project compendium can be shared with a compendium recipient. The compendium recipient starts exploring the project by opening navigate.html in a web browser. (copied from main text).
 
