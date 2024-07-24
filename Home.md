@@ -8,18 +8,28 @@ Reproducibility of computational research is often challenging despite establish
 
 ***
 
-GitHub repository containing the ENCORE sFSS template:
+ENCORE WIKI
+
+* [](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki)
+
+ENCORE Discussions
+
+* [](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/discussions)
+
+ENCORE template:
 
 * https://github.com/EDS-Bioinformatics-Laboratory/ENCORE
 
-sFSS Navigator: 
+Compendium Navigator: 
 
 * https://github.com/EDS-Bioinformatics-Laboratory/FSS-Navigator
 
-Scripts to automate specific ENCORE tasks are found here:
+AUTOMATION:
+
 * https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION
 
-ENCORE supplementary material: 
+ENCORE SUPPLEMENT: 
+
 * https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT
 
 ***
