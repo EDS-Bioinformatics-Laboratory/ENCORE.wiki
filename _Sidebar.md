@@ -5,7 +5,7 @@
 * [Predefined files][predefinedfiles]
 * [Navigator][navigator]
 * [Complementary Tools][tools]
-* [Manual][manual]
+* [Documentation][documentation]
 * [Version history][history]
 * [Credits][credits]
 * [License][license]
@@ -18,7 +18,7 @@
 [predefinedfiles]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Predefined-files
 [Navigator]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/sFSS-Navigator
 [tools]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Complementary-Tools
-[manual]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Manual
+[documentation]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Documentation
 [history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Version-History
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
 [license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
