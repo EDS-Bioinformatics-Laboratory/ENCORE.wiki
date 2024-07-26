@@ -6,6 +6,12 @@
 ***
 OLDER VERSIONS
 ***
+
+## Version 4.1.1 Natt Comm Supplement (26 July 2024)
+* This version is linked with Zenodo (see https://guides.github.com/activities/citable-code) and received a DOI.
+* Every future release of ENCORE will automatically be assigned a new DOI.
+* The Compendium Navigator (aka the sFSS Navigator) has also been linked separately.
+
 ## Version 4.1.1 (19 June 2024)
 **Note: This version is the first version that has a separate branch in the repository. Future versions will also get their own branch.**
 * Various changes, extentions, and changes to the README files
