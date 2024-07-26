@@ -6,6 +6,8 @@
 ENCORE is an initiative of the Bioinformatics Laboratory ([www.bioinformaticslaboratory.eu](http://www.bioinformaticslaboratory.eu)) and can be cited as
 * van Kampen, A., Mahamune, U., Jongejan, A., van Schaik, B., Balashova, D., Lashgari, D., Pras-Raves, M., Wever, E., Dane, A., Valiente, R.G., and Moerland, P (2024). ENCORE. A Practical Implementation to Improve Reproducibility and Transparency of Computational Research. *Manuscript In prep*.
 
+* GitHub repository corresponding to publication: [https://doi.org/10.5281/zenodo.12938252](https://doi.org/10.5281/zenodo.12938252) 
+
 An early preprint can be found at MetaArXiv:
 * van Kampen, A., Mahamune, U., Jongejan, A., van Schaik, B., Balashova, D., Lashgari, D., Pras-Raves, M., Wever, E., Dane, A., Valiente, R.G., and Moerland, P (2024). ENCORE. A Practical Implementation to Improve Reproducibility and Transparency of Computational Research. [MetaArXiv](https://osf.io/preprints/metaarxiv/m9yqz/). February 19. [doi:10.31222/osf.io/m9yqz](). Supplementary materials: [osf.io/j9hmw/](https://osf.io/j9hmw/)
 
