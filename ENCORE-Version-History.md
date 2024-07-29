@@ -1,5 +1,7 @@
 ## Version 4.x (23 July 2024; CURRENT VERSION)
-* Updated README file with version number
+* Updated README file: 
+   * added version number
+   * referred to instructions to install Python environment to run the Compendium (sFSS) Navigator.
 * Removed the MetaArXiv manuscript from the /Manuscript folder. Current and future manuscripts will be available from this WIKI.
 
 
