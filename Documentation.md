@@ -4,8 +4,8 @@ The ENCORE documentation comprises several parts
 
 * **Pre-defined** files (component 2) that are found in all subdirectories of the ENCORE template. The pre-defined files contain instructions about the minimum information that needs to be provided in terms of documentation for the different parts of a project. 
 
-* **Git/GitHub**\
-   * **'commits' and 'branches'** [[here](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT/tree/main/DOCUMENTATION/GitHub)]
+* **Git/GitHub**
+   * Understanding **'commits' and 'branches'** [[here](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-SUPPLEMENT/tree/main/DOCUMENTATION/GitHub)]
 
 * See also [ENCORE_AUTOMATION](https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION) for scripts that automate specific ENCORE tasks.
 
